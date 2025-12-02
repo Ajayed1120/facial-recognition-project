@@ -21,7 +21,7 @@ If companies or governments use FRT secretly, the public may lose trust in insti
 
 ### Ethical Lens 1: Utilitarianism (Greatest Good for the Greatest Number)
 
-![Utilitarianism Ethical Lens](images/A_flat-style_digital_illustration_infographic_titl.png)
+(images/A_flat-style_digital_illustration_infographic_titl.png)
 
 A utilitarian perspective supports FRT if it provides more benefits than harm
 
