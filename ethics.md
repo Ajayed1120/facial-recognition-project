@@ -17,11 +17,14 @@ Misidentification can lead to wrongful arrests, job denial, or discrimination.
 **Loss of Trust:**  
 If companies or governments use FRT secretly, the public may lose trust in institutions.
 
----
 
-## Ethical Lens 1: Utilitarianism (Greatest Good for the Greatest Number)
 
-A utilitarian perspective supports FRT if it provides more benefits than harm.  
+### Ethical Lens 1: Utilitarianism (Greatest Good for the Greatest Number)
+
+![Utilitarianism Ethical Lens](images/A_flat-style_digital_illustration_infographic_titl.png)
+
+A utilitarian perspective supports FRT if it provides more benefits than harm
+
 For example:  
 - finding missing people  
 - catching criminals  
